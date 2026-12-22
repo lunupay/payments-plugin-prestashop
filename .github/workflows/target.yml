@@ -1,0 +1,11 @@
+name: Target
+
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened]
+
+jobs:
+  lint:
+    runs-on: self-hosted
+    steps:
+      - run: echo "target ok"
